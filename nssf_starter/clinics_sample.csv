@@ -1,0 +1,9 @@
+name,scheme,lat,lon,phone,type
+Sample Clinic A,general,11.5340,104.9560,012 000 001,Health Center
+Sample Clinic B,occupational,11.5360,104.9540,012 000 002,Private Clinic
+Sample Clinic C,general,11.5980,104.8800,012 000 003,Health Center
+Sample Clinic D,occupational,11.5960,104.8820,012 000 004,National Hospital
+Sample Clinic E,general,11.5300,104.9100,012 000 005,Health Center
+Sample Clinic F,occupational,11.5800,104.9000,012 000 006,Private Clinic
+Sample Clinic G,general,11.5700,104.9200,012 000 007,National Hospital
+Sample Clinic H,occupational,11.5700,104.9250,012 000 008,National Hospital
